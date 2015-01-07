@@ -20,4 +20,5 @@
 * [ECG QRS detection](http://www.masys.url.tw/AU/2014SP/BMSD-D/Text/BMSD-text-ECG_QRS_Detection.pdf)
 * [A real-time QRS detection algorithm](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4122029)
 * [Analysis of galvanic skin responses with principal components and clustering techniques](http://bsamig.uef.fi/pdf/pcaingsr.pdf)
-* [Analysis of First-Derivative Based QRS Detection Algorithms](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2532677/pdf/nihms63627.pdf) 
+* [Analysis of First-Derivative Based QRS Detection Algorithms](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2532677/pdf/nihms63627.pdf)
+* [Wavelet Based QRS Complex Detection of ECG Signal](http://arxiv.org/pdf/1209.1563.pdf)

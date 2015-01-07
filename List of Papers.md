@@ -18,3 +18,4 @@
 
 ### algorithms
 * [A real-time QRS detection algorithm](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4122029)
+* [Analysis of galvanic skin responses with principal components and clustering techniques](http://bsamig.uef.fi/pdf/pcaingsr.pdf)

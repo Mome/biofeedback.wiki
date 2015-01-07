@@ -17,5 +17,7 @@
 * [Heart rate variability : Standards of measurement, physiological interpretation, andclinical use](http://www.escardio.org/guidelines-surveys/esc-guidelines/Scientific_Statements/Documents/guidelines-Heart-Rate-Variability-FT-1996.pdf)
 
 ### algorithms
+* [ECG QRS detection](http://www.masys.url.tw/AU/2014SP/BMSD-D/Text/BMSD-text-ECG_QRS_Detection.pdf)
 * [A real-time QRS detection algorithm](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4122029)
 * [Analysis of galvanic skin responses with principal components and clustering techniques](http://bsamig.uef.fi/pdf/pcaingsr.pdf)
+* [Analysis of First-Derivative Based QRS Detection Algorithms](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2532677/pdf/nihms63627.pdf) 

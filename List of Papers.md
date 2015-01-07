@@ -22,3 +22,4 @@
 * [Analysis of galvanic skin responses with principal components and clustering techniques](http://bsamig.uef.fi/pdf/pcaingsr.pdf)
 * [Analysis of First-Derivative Based QRS Detection Algorithms](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2532677/pdf/nihms63627.pdf)
 * [Wavelet Based QRS Complex Detection of ECG Signal](http://arxiv.org/pdf/1209.1563.pdf)
+* [R Peak Detection in Electrocardiogram Signal Based on an Optimal Combination of Wavelet Transform, Hilbert Transform, and Adaptive Thresholding](file:///home/student/m/mmeier/Downloads/11-477-1-PB.pdf)

@@ -6,7 +6,7 @@
 * [Personalized stress detection from physiological measurements](http://www.ca.cs.cmu.edu/projects/stress_detect/stress_detect.pdf)
 * [Discriminating Stress From Cognitive Load Using a Wearable EDA Device](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=5325784)
 * [Ultra Short Term Analysis of Heart Rate Variability for Monitoring Mental Stress in Mobile Settings ](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4353378)
-* [Influence of Mental Stress on Heart Rate and Heart Rate Variability (ftp://ftp.esat.kuleuven.be/sista/ida/reports/08-214.pdf)
+* [Influence of Mental Stress on Heart Rate and Heart Rate Variability](ftp://ftp.esat.kuleuven.be/sista/ida/reports/08-214.pdf)
 
 ### what is stress
 * [The neuro-synphony of stress](http://www.nature.com/nrn/journal/v10/n6/pdf/nrn2632.pdf)

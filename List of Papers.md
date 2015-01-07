@@ -4,6 +4,8 @@
 * [Activity-aware mental stress detection using physiological sensors](http://link.springer.com/chapter/10.1007/978-3-642-29336-8_12)
 * [Detecting stress during real-world driving tasks using physiological sensors](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1438384)
 * [Personalized stress detection from physiological measurements](http://www.ca.cs.cmu.edu/projects/stress_detect/stress_detect.pdf)
+* [Discriminating Stress From Cognitive Load Using a Wearable EDA Device](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=5325784)
+* [Ultra Short Term Analysis of Heart Rate Variability for Monitoring Mental Stress in Mobile Settings ](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4353378)
 
 ### what is stress
 * [The neuro-synphony of stress](http://www.nature.com/nrn/journal/v10/n6/pdf/nrn2632.pdf)
@@ -12,3 +14,6 @@
 * [An investigation into physiological responses in virtual environments: an objective measurement of presence](http://vrphobia.com/library/internet/000004.pdf)
 * [Analysis of Physiological Response to Two Virtual Environments: Driving and Flying Simulation](vrphobia.eu/files/download/418)
 * [Heart rate variability : Standards of measurement, physiological interpretation, andclinical use](http://www.escardio.org/guidelines-surveys/esc-guidelines/Scientific_Statements/Documents/guidelines-Heart-Rate-Variability-FT-1996.pdf)
+
+### algorithms
+* [A real-time QRS detection algorithm](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4122029)

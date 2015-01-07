@@ -11,3 +11,4 @@
 ### physiological data in general
 * [An investigation into physiological responses in virtual environments: an objective measurement of presence](http://vrphobia.com/library/internet/000004.pdf)
 * [Analysis of Physiological Response to Two Virtual Environments: Driving and Flying Simulation](vrphobia.eu/files/download/418)
+* [Heart rate variability : Standards of measurement, physiological interpretation, andclinical use](http://www.escardio.org/guidelines-surveys/esc-guidelines/Scientific_Statements/Documents/guidelines-Heart-Rate-Variability-FT-1996.pdf)

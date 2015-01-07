@@ -1,6 +1,6 @@
 # List of Papers :
 
-## Measure stress with ecg and gsr
+### Measure stress with ecg and gsr
 * [Listen to Your Heart: Stress Prediction Using Consumer Heart Rate Sensors.](http://cs229.stanford.edu/proj2013/LiuUlrich-ListenToYourHeart-StressPredictionUsingConsumerHeartRateSensors.pdf)
 * [What's your current stress level? Detection of stress patterns from GSR sensor data](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6137431)
 * [Activity-aware mental stress detection using physiological sensors](http://link.springer.com/chapter/10.1007/978-3-642-29336-8_12)

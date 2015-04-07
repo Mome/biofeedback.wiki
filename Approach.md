@@ -14,6 +14,15 @@
 ## own approach
 * lowpass or median filter
 * highpass to fit baseline
+
 * or: convolve with very big filter, substract from original signal
 * maybe calculate a difference function
 * calculate mean magnitude of this function
+
+### ECG processing
+1. remove unusable data by error value (0,5)
+2. calculate beats
+3. fill gaps by size
+4. data from too big gaps
+5. calculate HR with gaussian convolution
+6. calculate HRV by diff(HR)
